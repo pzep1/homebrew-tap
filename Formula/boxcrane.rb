@@ -1,8 +1,8 @@
 class Boxcrane < Formula
   desc "Native Linux VMs and workspaces on Apple silicon, written in Blood"
-  homepage "https://pzep1.github.io/boxcrane"
-  url "https://github.com/pzep1/boxcrane/releases/download/v0.8.0/boxcrane-darwin-arm64.tar.gz"
-  sha256 "a536b91958c9e4fe8167c2ab845e4d8b2e3a989772ed91030cba6ce402245525"
+  homepage "https://znz-systems.github.io/boxcrane"
+  url "https://github.com/ZNZ-systems/boxcrane/releases/download/v0.9.0/boxcrane-darwin-arm64.tar.gz"
+  sha256 "d79d66ae9229f59c04a1e619f2992559b6c8ae2442470630b003a3f54e82b509"
   license "MIT"
 
   depends_on arch: :arm64
@@ -10,7 +10,7 @@ class Boxcrane < Formula
   depends_on "zstd"
 
   def install
-    libexec.install "boxcrane", "bx", "boxcrane-vm", "ramdisk", "ubuntu-start", "skills"
+    libexec.install "boxcrane", "bx", "boxcrane-vm", "libboxcrane.dylib", "ramdisk", "ubuntu-start", "skills"
     bin.install_symlink libexec/"boxcrane"
     bin.install_symlink libexec/"bx"
   end
