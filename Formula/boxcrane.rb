@@ -1,8 +1,8 @@
 class Boxcrane < Formula
   desc "Native Linux VMs and workspaces on Apple silicon, written in Blood"
   homepage "https://znz-systems.github.io/boxcrane"
-  url "https://github.com/ZNZ-systems/boxcrane/releases/download/v0.9.2/boxcrane-darwin-arm64.tar.gz"
-  sha256 "f102a9a06e27649809ad2af952fb3109f7c66f9e66883a225a2cdc559626ff2c"
+  url "https://github.com/ZNZ-systems/boxcrane/releases/download/v0.10.0/boxcrane-darwin-arm64.tar.gz"
+  sha256 "b326f9259a6d1ac2a9b3a2254c5e05e1494ce2f61b81494e3c2e31de2d785003"
   license "MIT"
 
   depends_on arch: :arm64
